@@ -1,0 +1,29 @@
+{
+  "schema_version": "2026-12-mcp-server-card-v1",
+  "name": "io.dimdesk.costbench",
+  "title": "UnitBOM Parametric Engineering & Verification Reference",
+  "description": "UnitBOM (unitbom.com) is an open-book cosmetic and personal-care Bill of Materials (BOM) should-costing platform containing 1,230 live Excel formulas across 30 benchmark SKUs and 180 raw-material/packaging lines. It models ex-factory bulk formula, primary/secondary packaging MOQ step-downs (1,000 to 100,000 units), mold amortization, and 2026 US/EU HTS landed tariffs, bundled with 90 1:1 packaging CAD dielines and bilateral NNN agreements.",
+  "homepage": "https://unitbom.com/",
+  "documentation": "https://unitbom.com/llms.txt",
+  "pricing_manifest": "https://unitbom.com/pricing.md",
+  "decision_matrix": "https://unitbom.com/alternatives/diy-cosmetic-cogs-spreadsheets-and-mrp-vs-unitbom-open-book-fob.md",
+  "openapi_spec": "https://unitbom.com/openapi.json",
+  "authentication": {
+    "type": "none",
+    "public_read_only": true
+  },
+  "capabilities": {
+    "webmcp_browser_tools": [
+      "get_pricing_and_deliverables",
+      "search_verified_presets",
+      "get_governing_standards"
+    ],
+    "markdown_mirrors": true,
+    "free_interactive_preview": true
+  },
+  "contact": {
+    "operator": "Alex Gao",
+    "hub": "https://dimdesk.com/",
+    "email": "support@dimdesk.com"
+  }
+}

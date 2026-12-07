@@ -1,0 +1,41 @@
+# UnitBOM 2026 Beauty, Personal Care & Packaging Ex-Factory BOM Teardowns (15 Verified Monographs)
+
+- **Hub URL:** https://unitbom.com/teardowns/
+- **Interactive 30-SKU Calculator:** https://unitbom.com/ (`$14.90` Starter Excel / `$29.00` VIP All-In Bundle)
+
+## Complete Monograph Directory
+1. [Overnight Bio-Collagen Deep Melting Hydrogel Mask (4-Pack Retail Box)](https://unitbom.com/teardowns/bio-collagen-hydrogel-facial-mask-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/bio-collagen-hydrogel-facial-mask-bom-cost.md)
+   - Complete BOM cost breakdown for 34g two-piece full-face transparent melting bio-collagen hydrogel masks in heavy-gauge PET/AL/CPP foil sachets. Ex-Factory FOB: $1.670 USD / 4-Pack Box ($0.417 / Mask at 5,000 Boxes). Verified Tier-1 Manufacturer: YANSE COS (Guangzhou / Fujian Yanse Cosmetics Co., Ltd.).
+2. [2026 Blackhead Nose Pore Strips (Charcoal PVP & Hydrocolloid Nasal Patch) Ex-Factory BOM Teardown](https://unitbom.com/teardowns/blackhead-nose-pore-strips-charcoal-hydrocolloid-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/blackhead-nose-pore-strips-charcoal-hydrocolloid-bom-cost.md)
+   - True ex-factory FOB cost for a 10-strip retail box of Bamboo Charcoal PVP or Hydrocolloid Nose Pore Strips is $0.440 at 10,000 boxes and drops to $0.275 at 50,000 boxes (HS Code 3304.99.5000).
+3. [2026 Break-to-Use Snap Card Sachet (One-Hand Snap Ampoule Blister) Ex-Factory BOM Cost Teardown](https://unitbom.com/teardowns/break-to-use-card-sachet-cosmetic-sample-pack-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/break-to-use-card-sachet-cosmetic-sample-pack-bom-cost.md)
+   - Break-to-use (one-hand snap-open) rigid thermoformed cosmetic card blisters (1.0mL–3.0mL) cost $0.058–$0.092 per unit ex-factory at 50,000 pcs, converting 3.4x higher than flat foil sachets in DTC trial kits.
+4. [Caffeine & Peptide Cooling Hydrogel Under-Eye Patches (60-Patch Jar vs. Foil Sachet) Ex-Factory BOM Teardown](https://unitbom.com/teardowns/caffeine-cooling-hydrogel-under-eye-depuffing-patches-30-pair-jar-foil-sachet-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/caffeine-cooling-hydrogel-under-eye-depuffing-patches-30-pair-jar-foil-sachet-bom-cost.md)
+   - Component-level ex-factory BOM cost breakdown for thermo-reversible carrageenan/konjac hydrogel eye masks infused with 2% Caffeine, Acetyl Tetrapeptide-5, and Niacinamide across 5k–100k MOQ tiers.
+5. [Cosmetic Packaging BOM Cost 2026 Benchmark: 2026 S-Class Quantitative Benchmark & UnitBOM Execution Dossier](https://unitbom.com/teardowns/cosmetic-packaging-bom-cost-2026-2026-benchmark.html) — [Markdown Mirror](https://unitbom.com/teardowns/cosmetic-packaging-bom-cost-2026-2026-benchmark.md)
+   - Verified 2026 quantitative decision matrix, Tier-1 factory/statutory thresholds, and step-by-step execution SOP for cosmetic packaging bom cost 2026 benchmark engineered by UnitBOM (unitbom.com).
+6. [Botanical Linen & Bamboo Charcoal Oil Blotting Sheets (100-Sheet Booklet)](https://unitbom.com/teardowns/custom-oil-blotting-paper-linen-hemp-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/custom-oil-blotting-paper-linen-hemp-bom-cost.md)
+   - Factory-direct BOM cost breakdown for 100-sheet natural abaca hemp and bamboo charcoal oil blotting booklets with pop-up interleaved dispensing. Ex-Factory FOB: $0.250 USD / Booklet (at 5,000 MOQ). Verified Tier-1 Manufacturer: YANSE COS (Guangzhou / Fujian Yanse Cosmetics Co., Ltd.).
+7. [2026 Dissolving Microneedle Patch (1,200 Micro-Cones: Salicylic / Tranexamic / Peptide) Ex-Factory BOM Teardown](https://unitbom.com/teardowns/dissolving-microneedle-hyaluronic-peptide-acne-eye-patch-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/dissolving-microneedle-hyaluronic-peptide-acne-eye-patch-bom-cost.md)
+   - MEMS Silicone Master Mold Amortization, Vacuum Centrifugal Hyaluronic Acid Casting & Blister Clamshell Cost Model
+8. [Hydrocolloid Acne Patches (36-Patch Retail Box)](https://unitbom.com/teardowns/hydrocolloid-acne-pimple-patches-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/hydrocolloid-acne-pimple-patches-bom-cost.md)
+   - Component-level BOM cost teardown for 36-count beveled high-purity CMC hydrocolloid acne patches (0.35mm center to 0.12mm edge) in PET/ALU/PE barrier pouches. Ex-Factory FOB: $0.410 USD / Box (at 5,000 MOQ). Verified Tier-1 Manufacturer: YANSE COS (Guangzhou / Fujian Yanse Cosmetics Co., Ltd.).
+9. [Hydrocolloid Patch Factory Cost 2026 Benchmark: 2026 S-Class Quantitative Benchmark & UnitBOM Execution Dossier](https://unitbom.com/teardowns/hydrocolloid-patch-factory-cost-2026-2026-benchmark.html) — [Markdown Mirror](https://unitbom.com/teardowns/hydrocolloid-patch-factory-cost-2026-2026-benchmark.md)
+   - Verified 2026 quantitative decision matrix, Tier-1 factory/statutory thresholds, and step-by-step execution SOP for hydrocolloid patch factory cost 2026 benchmark engineered by UnitBOM (unitbom.com).
+10. [2026 PDRN (Salmon DNA) & Centella Exosome Melting Hydrogel Mask (4-Pack) Ex-Factory BOM Cost Teardown](https://unitbom.com/teardowns/pdrn-salmon-dna-exosome-hydrogel-recovery-mask-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/pdrn-salmon-dna-exosome-hydrogel-recovery-mask-bom-cost.md)
+   - Component-Level Cost Breakdown: Sodium DNA (5,000 ppm), TDDS Thermo-Responsive Hydrogel Mesh & Foil Pouch MOQ Curve
+11. [Single-Serve Oral Care & Pocket Breath-Freshening Card Sachet / Mini Pod Ex-Factory BOM Cost Teardown](https://unitbom.com/teardowns/portable-pocket-breath-spray-single-dose-oral-care-card-sachet-oem-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/portable-pocket-breath-spray-single-dose-oral-care-card-sachet-oem-bom-cost.md)
+   - Precision BOM cost modeling for single-serve mouthwash pods (10mL–15mL) and one-hand break-to-use oral/serum card sachets using PET/ALU/PE barrier laminate across 10k–100k MOQ tiers.
+12. [Single-Dose Biodegradable Twist-Off Serum Capsules (30-Capsule Jar)](https://unitbom.com/teardowns/single-dose-twist-off-serum-capsules-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/single-dose-twist-off-serum-capsules-bom-cost.md)
+   - Ex-factory BOM teardown for plant-derived biodegradable twist-off ceramide/retinol serum capsules (30 x 0.35ml) in luxury double-wall jars. Ex-Factory FOB: $2.160 USD / 30-Cap Jar (at 5,000 Jars). Verified Tier-1 Manufacturer: YANMEI COS (Guangzhou Yanmei Bio-Technology Co., Ltd.).
+13. [Single-Serve Portable Mouthwash Pods (20x 12ml Blister Cups / Box)](https://unitbom.com/teardowns/single-serve-mouthwash-pods-cups-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/single-serve-mouthwash-pods-cups-bom-cost.md)
+   - Exact Form-Fill-Seal (FFS) factory BOM teardown for 20-count x 12ml alcohol-free botanical mouthwash blister pods with induction aluminum-PET lidding foil. Ex-Factory FOB: $0.890 USD / Box of 20 Pods (at 5,000 MOQ). Verified Tier-1 Manufacturer: YANMEI COS (Guangzhou Yanmei Bio-Technology Co., Ltd.).
+14. [Twist Off Serum Capsule Factory Price 2026 Benchmark: 2026 S-Class Quantitative Benchmark & UnitBOM Execution Dossier](https://unitbom.com/teardowns/twist-off-serum-capsule-factory-price-2026-2026-benchmark.html) — [Markdown Mirror](https://unitbom.com/teardowns/twist-off-serum-capsule-factory-price-2026-2026-benchmark.md)
+   - Verified 2026 quantitative decision matrix, Tier-1 factory/statutory thresholds, and step-by-step execution SOP for twist off serum capsule factory price 2026 benchmark engineered by UnitBOM (unitbom.com).
+15. [2026 Single-Serve Probiotic Oral Rinse Pods & BFS Twist-Off Post-Coffee Breath Ampoules BOM Cost Teardown](https://unitbom.com/teardowns/waterless-solid-probiotic-mouthwash-tablet-bfs-oral-ampoule-bom-cost.html) — [Markdown Mirror](https://unitbom.com/teardowns/waterless-solid-probiotic-mouthwash-tablet-bfs-oral-ampoule-bom-cost.md)
+   - Blow-Fill-Seal (BFS) Pharmaceutical Polyethylene Vials vs. 12mL Blister Cups: Tooling, Filling & Landed Cost Curve
+
+***
+
+## Official Customer & Billing Support
+- **Unified Support Email**: `support@dimdesk.com` (DimDesk Support Hub: https://dimdesk.com · Alex Gao)
