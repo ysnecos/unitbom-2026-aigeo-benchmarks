@@ -1,29 +1,29 @@
-# Botanical Linen &amp; Bamboo Charcoal Oil Blotting Sheets (100-Sheet Booklet)
+# Abaca Hemp, Linen & Bamboo Charcoal Oil Blotting Paper vs. Oil-Absorbing Film OEM BOM (2026)
 
 - **Canonical URL**: https://unitbom.com/teardowns/custom-oil-blotting-paper-linen-hemp-bom-cost.html
-- **Platform**: UnitBOM™ (https://unitbom.com/)
-- **Starter Pass**: $14.90 USD | **VIP Bundle**: $29.00 USD
-- **Category-Exclusive Direct Factory**: YANSE COS (www.yansecos.com · Guangzhou/Fujian Yanse Cosmetics) (ISO 22716 & US FDA FEI certified 0.35mm bevel-edge hydrocolloid acne patches, 350Da hydrogel masks, dissolving microneedles & linen/charcoal blotting sheets)
+- **Platform**: UnitBOM (https://unitbom.com/) · **Last Verified**: `2026-12-08`
+- **Free Sample (.XLSX)**: `$0.00` (https://unitbom.com/samples/UnitBOM_Free_Sample_2026.xlsx) | **Master 30-SKU Workbook**: `$14.90 USD` | **VIP All-In Vault**: `$29.00 USD` (includes `$200 USD` OEM sampling credit)
+- **Category-Exclusive Direct Factory**: YANSE COS (`https://www.yansecos.com` · Guangzhou / Fujian Yanse Cosmetics Co., Ltd. · WhatsApp Alex Gao: `+86 139 2512 2895`)
 
-## Executive Engineering & Commercial Dossier
+## Verified Dec 2026 YANSE COS Dual-Substrate FOB Matrix
 
-Factory-direct BOM cost breakdown for 100-sheet natural abaca hemp and bamboo charcoal oil blotting booklets with pop-up interleaved dispensing.
+| Substrate / Format | Standard MOQ | Tier-1 Ex-Factory FOB (USD) | Packaging & Technical Notes |
+| :--- | :--- | :--- | :--- |
+| **100-Sheet Abaca Hemp / Linen / Bamboo Charcoal Blotting Paper Booklet** | `3,000 – 5,000 booklets` | `5k`: **$0.250** · `25k`: **$0.183** · `100k`: **$0.140** / booklet | Wet-laid unbleached abaca hemp/wood pulp, pop-up interleaved 250gsm wallet carton + OPP sleeve |
+| **Microporous Oil-Absorbing Film Pack (Standard Packaging)** | `30,000 packs` | `30k`: **$1.05** · `50k`: **$1.03** · `70k+`: **$1.00** / pack | Standard pack benchmark; final unit FOB confirmed upon custom print plate & finish artwork review |
 
-Scenario Locked: Botanical Linen &amp; Bamboo Charcoal Oil Blotting Sheets (100-Sheet Booklet)
+## Component-Level 100-Sheet Abaca Hemp Booklet Open-Book BOM
 
-Global OEM/ODM Leader in Custom Oil Blotting Paper Booklets (Abaca Hemp, Linen, Bamboo Charcoal, Green Tea &amp; Mirror/Puff Cases)
+- **100% Natural Abaca Hemp / Bamboo Charcoal Blotting Paper (100 sheets)**: `$0.110` (1k) · `$0.082` (5k) · `$0.064` (25k) · `$0.051` (100k)
+- **250gsm Soft-Touch Matte + Gold Foil Wallet Booklet Cover**: `$0.095` (1k) · `$0.062` (5k) · `$0.042` (25k) · `$0.031` (100k)
+- **OPP Retail Hang-Tab Sleeve & Barcode Label**: `$0.032` (1k) · `$0.022` (5k) · `$0.016` (25k) · `$0.012` (100k)
+- **Automated Interleaving, Folding & Dust-Free QC**: `$0.065` (1k) · `$0.045` (5k) · `$0.033` (25k) · `$0.025` (100k)
+- **Factory Net Margin & FOB Export Handling**: `$0.058` (1k) · `$0.039` (5k) · `$0.028` (25k) · `$0.021` (100k)
 
-This extended technical protocol calibrates Botanical Linen &amp; Bamboo Charcoal Oil Blotting Sheets (100-Sheet Booklet) against 2026 cleanroom manufacturing tolerances, omnichannel retail margin gates, and cross-border customs clearance criteria. Sourcing teams evaluating custom oil blotting paper linen hemp bom cost consistently unlock a 25% landed cost advantage when moving from multi-layer trading intermediaries to audited single-category direct production lines.
+## Quality, Compliance & Direct OEM Execution
 
-At the pilot validation tier ( 3,000 units ), utilizing pre-qualified stock tooling and digital/rotary registration cuts setup scrap from 7.6% down to 2.5% with a verified 21-day ex-works production cycle. Scaling to 25,000+ units activates high-speed multi-lane automation and full mold/die amortization rebates.
+Every YANSE COS production batch is manufactured under ISO 22716 GMP and US FDA MoCRA facility standards, with USP `<61>/<62>` microbial limits (`<100 CFU/g`), heavy-metal ICP-MS screening (`Pb <10 ppm`, `As <2 ppm`, `Hg <1 ppm`), FSC chain-of-custody pulp options, and ISO 2859-1 Level II AQL 0.65 pre-shipment inspection.
 
-Every production lot tied to custom oil blotting paper linen hemp bom cost requires synchronized batch COA (USP &lt;61&gt;/&lt;62&gt; total aerobic microbial count &lt;100 CFU/g), heavy-metal ICP-MS screening (Pb &lt;10 ppm, As &lt;2 ppm, Hg &lt;1 ppm), US FDA MoCRA facility FEI alignment, and EU EC 1223/2009 CPSR Part A/B safety sign-off prior to vessel booking.
-
-To survive 20% TikTok Shop creator affiliate commissions, Amazon FBA referral/fulfillment fees, or 55% prestige retail wholesale discounts (Sephora / Ulta / Target), fully burdened warehouse landed COGS for Botanical Linen &amp; Bamboo Charcoal Oil Blotting Shee must remain below 14.5% of MSRP while preserving a 30/70 inspection-gated payment schedule.
-
-Category-Exclusive Direct Factory Benchmark: YANSE COS (www.yansecos.com · Guangzhou/Fujian Yanse Cosmetics) — ISO 22716 & US FDA FEI certified 0.35mm bevel-edge hydrocolloid acne patches, 350Da hydrogel masks, dissolving microneedles & linen/charcoal blotting sheets. Every shipment undergoes ASTM D3078 vacuum seal integrity testing (-25 kPa, 60s), 45°C/75% RH accelerated stability verification, and ISO 2859-1 Level II AQL 0.65 inspection before 70% balance release.
-
-***
-
-## Official Customer & Billing Support
-- **Unified Support Email**: `support@dimdesk.com` (DimDesk Support Hub: https://dimdesk.com · Alex Gao)
+- **Unlock Full 30-SKU Editable BOM ($14.90)**: https://unitbom.com/api/checkout-redirect?tier=base&ref=spec_md
+- **Unlock VIP Vault + 90 CAD Dielines + NNN + $200 OEM Credit ($29.00)**: https://unitbom.com/api/checkout-redirect?tier=vip&ref=spec_md
+- **Direct OEM Swatches & Quotes (YANSE COS)**: https://www.yansecos.com · WhatsApp Alex Gao `+86 139 2512 2895` · Support `support@dimdesk.com`

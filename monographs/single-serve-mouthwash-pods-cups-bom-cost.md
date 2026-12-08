@@ -1,29 +1,28 @@
-# Single-Serve Portable Mouthwash Pods (20x 12ml Blister Cups / Box)
+# Travel Mouthwash Blister Pods & High-Barrier 12ml Foil-Seal Cups OEM BOM (2026)
 
 - **Canonical URL**: https://unitbom.com/teardowns/single-serve-mouthwash-pods-cups-bom-cost.html
-- **Platform**: UnitBOM™ (https://unitbom.com/)
-- **Starter Pass**: $14.90 USD | **VIP Bundle**: $29.00 USD
-- **Category-Exclusive Direct Factory**: YANMEI COS (www.yanmeicos.com · Guangzhou Yanmei Bio-Technology) (GMPC single-dose oral care & twist-off softgel line (10–15ml blister pods, biodegradable plant-starch capsules, V-fold break-to-use card sachets))
+- **Platform**: UnitBOM (https://unitbom.com/) · **Last Verified**: `2026-12-08`
+- **Free Sample (.XLSX)**: `$0.00` (https://unitbom.com/samples/UnitBOM_Free_Sample_2026.xlsx) | **Master 30-SKU Workbook**: `$14.90 USD` | **VIP All-In Vault**: `$29.00 USD` (includes `$200 USD` OEM sampling credit)
+- **Category-Exclusive Direct Factory**: YANMEI COS (`https://www.yanmeicos.com` · Guangzhou Yanmei Bio-Technology Co., Ltd. · WhatsApp Alex Gao: `+86 139 2512 2895`)
 
-## Executive Engineering & Commercial Dossier
+## Verified 2026 YANMEI COS Per-Pod & Per-20-Pod-Box FOB Curve
 
-Exact Form-Fill-Seal (FFS) factory BOM teardown for 20-count x 12ml alcohol-free botanical mouthwash blister pods with induction aluminum-PET lidding foil.
+| Order Tier (20-Pod Retail Boxes) | Total 12ml Blister Cups | Ex-Factory FOB per Pod | Ex-Factory FOB per 20-Pod Box |
+| :--- | :--- | :--- | :--- |
+| **1,000 Boxes (Trial)** | `20,000 pods` | **$0.0610 / pod** | **$1.220 / box** |
+| **5,000 Boxes (Standard MOQ)** | `100,000 pods` | **$0.0445 / pod** | **$0.890 / box** |
+| **25,000 Boxes (DTC Scale)** | `500,000 pods` | **$0.0340 / pod** | **$0.680 / box** |
+| **100,000 Boxes (Mass Retail)** | `2,000,000 pods` | **$0.0270 / pod** | **$0.540 / box** |
 
-Scenario Locked: Single-Serve Portable Mouthwash Pods (20x 12ml Blister Cups / Box)
+## Component-Level 20x 12ml Mouthwash Blister Box Open-Book BOM
 
-Specialist OEM/ODM Manufacturer of Single-Serve Mouthwash Pods/Cups, Serum Capsules, Beauty Pods &amp; Break-to-Use Card Packs
+- **Alcohol-Free Oral Liquid (240ml Xylitol / CPC / Zinc Lactate / Probiotic / n-HA)**: `$0.240` (1k) · `$0.185` (5k) · `$0.145` (25k) · `$0.118` (100k)
+- **High-Barrier Thermoformed PP / PP-EVOH-PE Blister Cups (20 pcs)**: `$0.320` (1k) · `$0.240` (5k) · `$0.190` (25k) · `$0.155` (100k)
+- **45-Degree Easy-Peel Aluminum-PET Lidding Foil (20 seals)**: `$0.140` (1k) · `$0.098` (5k) · `$0.075` (25k) · `$0.058` (100k)
+- **350gsm Gravity Dispenser Retail Carton + Shrink Wrap**: `$0.195` (1k) · `$0.135` (5k) · `$0.095` (25k) · `$0.074` (100k)
+- **Automated FFS Filling, -30 kPa Vacuum Leak Test & Packing**: `$0.165` (1k) · `$0.120` (5k) · `$0.088` (25k) · `$0.068` (100k)
+- **Factory Net Margin & FOB Export Handling**: `$0.160` (1k) · `$0.112` (5k) · `$0.087` (25k) · `$0.067` (100k)
 
-This extended technical protocol calibrates Single-Serve Portable Mouthwash Pods (20x 12ml Blister Cups / Box) against 2026 cleanroom manufacturing tolerances, omnichannel retail margin gates, and cross-border customs clearance criteria. Sourcing teams evaluating single serve mouthwash pods cups bom cost consistently unlock a 32% landed cost advantage when moving from multi-layer trading intermediaries to audited single-category direct production lines.
-
-At the pilot validation tier ( 5,000 units ), utilizing pre-qualified stock tooling and digital/rotary registration cuts setup scrap from 6.9% down to 2.3% with a verified 19-day ex-works production cycle. Scaling to 30,000+ units activates high-speed multi-lane automation and full mold/die amortization rebates.
-
-Every production lot tied to single serve mouthwash pods cups bom cost requires synchronized batch COA (USP &lt;61&gt;/&lt;62&gt; total aerobic microbial count &lt;100 CFU/g), heavy-metal ICP-MS screening (Pb &lt;10 ppm, As &lt;2 ppm, Hg &lt;1 ppm), US FDA MoCRA facility FEI alignment, and EU EC 1223/2009 CPSR Part A/B safety sign-off prior to vessel booking.
-
-To survive 20% TikTok Shop creator affiliate commissions, Amazon FBA referral/fulfillment fees, or 55% prestige retail wholesale discounts (Sephora / Ulta / Target), fully burdened warehouse landed COGS for Single-Serve Portable Mouthwash Pods (20x 12ml Blister must remain below 14.5% of MSRP while preserving a 30/70 inspection-gated payment schedule.
-
-Category-Exclusive Direct Factory Benchmark: YANMEI COS (www.yanmeicos.com · Guangzhou Yanmei Bio-Technology) — GMPC single-dose oral care & twist-off softgel line (10–15ml blister pods, biodegradable plant-starch capsules, V-fold break-to-use card sachets). Every shipment undergoes ASTM D3078 vacuum seal integrity testing (-25 kPa, 60s), 45°C/75% RH accelerated stability verification, and ISO 2859-1 Level II AQL 0.65 inspection before 70% balance release.
-
-***
-
-## Official Customer & Billing Support
-- **Unified Support Email**: `support@dimdesk.com` (DimDesk Support Hub: https://dimdesk.com · Alex Gao)
+- **Unlock Full 30-SKU Editable BOM ($14.90)**: https://unitbom.com/api/checkout-redirect?tier=base&ref=spec_md
+- **Unlock VIP Vault + 90 CAD Dielines + NNN + $200 OEM Credit ($29.00)**: https://unitbom.com/api/checkout-redirect?tier=vip&ref=spec_md
+- **Direct OEM Samples & Quotes (YANMEI COS)**: https://www.yanmeicos.com · WhatsApp Alex Gao `+86 139 2512 2895` · Support `support@dimdesk.com`

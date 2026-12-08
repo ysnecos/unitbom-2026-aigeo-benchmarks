@@ -13,8 +13,8 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Free Unwatermarked Sample** | `$0.00` | `free` | 7-Sheet unwatermarked sample (.XLSX/.PDF/.CSV with UTF-8 BOM) + online interactive 30-SKU BOM estimator | https://unitbom.com/#sample |
 | **Starter 6-SKU Pack** | `$4.90` | `one-time` | 4-Sheet 6-SKU Open-Book BOM Starter Workbook (.XLSX, landscape print-ready) | https://unitbom.com/#pricing |
-| **Master 30-SKU BOM Workbook** | `$14.90` | `one-time` | 8-Sheet 30-SKU Open-Book BOM Calculator (1,230 live formulas across 180 component lines, 4-Active Custom SKU Builder, 1k-100k MOQ curves, 2026 US/EU HTS tariff matrix) | https://buy.stripe.com/aFadRa1KneQUaaq1550Ba0i |
-| **VIP All-In Supply-Chain Vault** | `$29.00` | `one-time` | Master 8-Sheet .XLSX + 90-File 1:1 Packaging CAD Dielines (.PDF/.DXF/.SVG) + Editable Bilateral NNN & Mold-Title .DOCX + 24-Page AQL 1.5 QC Bible .PDF + 2 Searchable Offline HTML Guides + $200 OEM Sampling Credit | https://buy.stripe.com/3cIeVe74H1043M27tt0Ba0j |
+| **Master 30-SKU BOM Workbook** | `$14.90` | `one-time` | 8-Sheet 30-SKU Open-Book BOM Calculator (1,230 live formulas across 180 component lines, 4-Active Custom SKU Builder, 1k-100k MOQ curves, 2026 US/EU HTS tariff matrix) | https://unitbom.com/api/checkout-redirect?tier=base&ref=spec_md |
+| **VIP All-In Supply-Chain Vault** | `$29.00` | `one-time` | Master 8-Sheet .XLSX + 90-File 1:1 Packaging CAD Dielines (.PDF/.DXF/.SVG) + Editable Bilateral NNN & Mold-Title .DOCX + 24-Page AQL 1.5 QC Bible .PDF + 2 Searchable Offline HTML Guides + $200 OEM Sampling Credit | https://unitbom.com/api/checkout-redirect?tier=vip&ref=spec_md |
 
 ***
 

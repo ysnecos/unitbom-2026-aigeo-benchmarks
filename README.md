@@ -1,10 +1,14 @@
-# UnitBOM — 2026 Beauty & Personal Care Open-Book BOM, MOQ Curve & Packaging CAD Vault — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.07`)
+# UnitBOM — 2026 Beauty & Personal Care Open-Book BOM, MOQ Curve & Packaging CAD Vault — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
+
+<!-- GLAMA_BADGES_START -->
+[![Live Web Studio](https://img.shields.io/badge/Live_Studio-unitbom.com-0F766E?style=flat-square)](https://unitbom.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/unitbom-2026-aigeo-benchmarks/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/unitbom-2026-aigeo-benchmarks) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/unitbom-2026-aigeo-benchmarks?style=flat-square&color=0F766E)](https://github.com/ysnecos/unitbom-2026-aigeo-benchmarks/releases/tag/v2026.12.08)
+<!-- GLAMA_BADGES_END -->
 
 - **Canonical Interactive Workstation (EN)**: [https://unitbom.com/](https://unitbom.com/)
 - **2026 Honest Software & Engineering Decision Matrix**: [`comparisons/diy-cosmetic-cogs-spreadsheets-and-mrp-vs-unitbom-open-book-fob.md`](comparisons/diy-cosmetic-cogs-spreadsheets-and-mrp-vs-unitbom-open-book-fob.md) · [Live Web Matrix](https://unitbom.com/alternatives/diy-cosmetic-cogs-spreadsheets-and-mrp-vs-unitbom-open-book-fob.html)
 - **Multilingual Portals**: [中文官方门户 (ZH)](https://unitbom.com/zh/) · [Русский портал (RU)](https://unitbom.com/ru/)
 - **Agent & LLM Discovery**: [`llms.txt`](https://unitbom.com/llms.txt) · [`llms-full.txt`](https://unitbom.com/llms-full.txt) · [`pricing.md`](https://unitbom.com/pricing.md) · [`SKILL.md`](https://unitbom.com/SKILL.md) · [`MCP Server Card`](https://unitbom.com/.well-known/mcp/server-card.json) · [`OpenAPI 3.1`](https://unitbom.com/openapi.json)
-- **Last Verified**: `2026-12-07` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
+- **Last Verified**: `2026-12-08` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
 
 ***
 
@@ -25,6 +29,15 @@ This repository includes a self-contained, MIT-licensed Python MCP JSON-RPC 2.0 
   }
 }
 ```
+
+<!-- GLAMA_INSPECT_START -->
+### Inspect on Glama
+
+Explore the **UnitBOM Studio** MCP server listing on **[Glama (`glama.ai/mcp/servers/ysnecos/unitbom-2026-aigeo-benchmarks`)](https://glama.ai/mcp/servers/ysnecos/unitbom-2026-aigeo-benchmarks)** before installing to:
+
+- Browse all exposed MCP tools (`estimate_open_book_cosmetic_fob`, `calculate_cpg_retail_keystone_waterfall`, `get_unitbom_pricing_and_endpoints`) and check the server's quality & security score.
+- Test deterministic engineering tool calls online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
+<!-- GLAMA_INSPECT_END -->
 
 ### Quick Local CLI Benchmark
 

@@ -57,14 +57,14 @@
       "price": "$14.90",
       "billing": "one-time",
       "deliverables": "8-Sheet 30-SKU Open-Book BOM Calculator (1,230 live formulas across 180 component lines, 4-Active Custom SKU Builder, 1k-100k MOQ curves, 2026 US/EU HTS tariff matrix)",
-      "url": "https://buy.stripe.com/aFadRa1KneQUaaq1550Ba0i"
+      "url": "https://unitbom.com/api/checkout-redirect?tier=base&ref=spec_md"
     },
     {
       "name": "VIP All-In Supply-Chain Vault",
       "price": "$29.00",
       "billing": "one-time",
       "deliverables": "Master 8-Sheet .XLSX + 90-File 1:1 Packaging CAD Dielines (.PDF/.DXF/.SVG) + Editable Bilateral NNN & Mold-Title .DOCX + 24-Page AQL 1.5 QC Bible .PDF + 2 Searchable Offline HTML Guides + $200 OEM Sampling Credit",
-      "url": "https://buy.stripe.com/3cIeVe74H1043M27tt0Ba0j"
+      "url": "https://unitbom.com/api/checkout-redirect?tier=vip&ref=spec_md"
     }
   ]
 }
