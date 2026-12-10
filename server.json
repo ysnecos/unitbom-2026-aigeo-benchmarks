@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ysnecos/unitbom-mcp",
-  "title": "UnitBOM Open-Book Cosmetic BOM",
-  "description": "Open-book cosmetic & personal-care OEM Bill of Materials, MOQ curve & retail margin estimator.",
+  "name": "com.unitbom/unitbom-mcp",
+  "title": "UnitBOM Beauty Costing Engine",
+  "description": "Open-book cosmetic OEM/ODM bill-of-materials, tooling amortization & DDP margin calculator.",
   "websiteUrl": "https://unitbom.com/",
   "repository": {
     "url": "https://github.com/ysnecos/unitbom-2026-aigeo-benchmarks",
     "source": "github"
   },
-  "version": "2026.12.8",
+  "version": "2026.12.11",
   "remotes": [
     {
       "type": "streamable-http",
